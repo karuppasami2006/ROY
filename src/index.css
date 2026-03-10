@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+
+  /* Roy Brand Colors */
+  --color-roy-maroon: #7A1C1C;
+  --color-roy-maroon-dark: #5a1212;
+  --color-roy-maroon-light: #9b2525;
+  --color-roy-black: #111111;
+  --color-roy-gold: #C9A66B;
+  --color-roy-gold-dark: #a88a52;
+  --color-roy-cream: #F7F4EF;
+  --color-roy-text: #222222;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased;
+    background-color: #F7F4EF;
+    color: #222222;
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: "Playfair Display", Georgia, serif;
+  }
+}
+
+@layer utilities {
+  .font-serif {
+    font-family: "Playfair Display", Georgia, serif;
+  }
+
+  .bg-roy-maroon { background-color: #7A1C1C; }
+  .bg-roy-maroon-dark { background-color: #5a1212; }
+  .bg-roy-maroon-light { background-color: #9b2525; }
+  .bg-roy-gold { background-color: #C9A66B; }
+  .bg-roy-gold-dark { background-color: #a88a52; }
+  .bg-roy-cream { background-color: #F7F4EF; }
+  .bg-roy-black { background-color: #111111; }
+
+  .text-roy-maroon { color: #7A1C1C; }
+  .text-roy-gold { color: #C9A66B; }
+  .text-roy-cream { color: #F7F4EF; }
+  .text-roy-black { color: #111111; }
+
+  .border-roy-maroon { border-color: #7A1C1C; }
+  .border-roy-gold { border-color: #C9A66B; }
+
+  .hover\:bg-roy-maroon-dark:hover { background-color: #5a1212; }
+  .hover\:bg-roy-gold-dark:hover { background-color: #a88a52; }
+  .hover\:text-roy-gold:hover { color: #C9A66B; }
+
+  .shadow-roy { box-shadow: 0 4px 32px rgba(122,28,28,0.12); }
+  .shadow-roy-lg { box-shadow: 0 8px 48px rgba(122,28,28,0.18); }
+
+  .gold-divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, #C9A66B, transparent);
+  }
+}
